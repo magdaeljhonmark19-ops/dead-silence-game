@@ -1,0 +1,249 @@
+.load-screen {
+  min-height: 100vh;
+  width: 100%;
+  padding: 40px 6%;
+  box-sizing: border-box;
+  color: #f5eee4;
+  background:
+    linear-gradient(rgba(12, 10, 12, 0.92), rgba(12, 10, 12, 0.96)),
+    url("/assets/Background/mansion.png");
+  background-size: cover;
+  background-position: center;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.load-header {
+  max-width: 1150px;
+  margin: 0 auto 45px;
+  position: relative;
+}
+
+.load-back-button {
+  background: transparent;
+  border: 1px solid rgba(201, 169, 111, 0.5);
+  color: #d9c5a2;
+  padding: 11px 20px;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.load-back-button:hover {
+  background: #6e252d;
+  border-color: #c9a96f;
+  color: white;
+}
+
+.load-title-block {
+  text-align: center;
+  margin-top: 35px;
+}
+
+.load-kicker {
+  display: block;
+  color: #c9a96f;
+  font-size: 12px;
+  letter-spacing: 5px;
+  margin-bottom: 15px;
+}
+
+.load-kicker span {
+  color: #8e3039;
+}
+
+.load-title-block h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  font-weight: normal;
+  letter-spacing: 2px;
+  margin: 0;
+  color: #f5eee4;
+  text-shadow: 0 3px 15px rgba(0, 0, 0, 0.8);
+}
+
+.load-description {
+  color: #b8aaa0;
+  font-size: 15px;
+  margin-top: 12px;
+}
+
+.load-content {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 30px;
+  background: rgba(20, 16, 18, 0.88);
+  border: 1px solid rgba(201, 169, 111, 0.35);
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.5);
+}
+
+.load-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(201, 169, 111, 0.3);
+  color: #d9c5a2;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.load-slots {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.load-slot {
+  min-height: 230px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 10px;
+  background: rgba(35, 27, 29, 0.95);
+  border: 1px solid rgba(201, 169, 111, 0.25);
+  color: #f5eee4;
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.load-slot:hover:not(:disabled) {
+  transform: translateY(-5px);
+  border-color: #c9a96f;
+  background: rgba(65, 39, 40, 0.95);
+}
+
+.load-slot.selected {
+  border: 2px solid #c9a96f;
+  background: rgba(91, 43, 47, 0.45);
+  box-shadow: 0 0 18px rgba(201, 169, 111, 0.15);
+}
+
+.load-slot:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.load-slot-number {
+  color: #c9a96f;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.load-scene-image {
+  width: 100%;
+  height: 125px;
+  object-fit: cover;
+  border: 1px solid rgba(201, 169, 111, 0.25);
+  filter: brightness(0.8);
+}
+
+.load-slot-name {
+  font-size: 17px;
+  color: #f5eee4;
+  font-weight: bold;
+}
+
+.load-slot-date {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  color: #a99b91;
+}
+
+.load-slot-empty {
+  min-height: 175px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  color: #c0aaa0;
+}
+
+.load-slot-empty strong {
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.load-slot-empty small {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  color: #897e78;
+  line-height: 1.5;
+}
+
+.load-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: 35px;
+}
+
+.load-actions button {
+  min-width: 230px;
+  padding: 15px 30px;
+  background: linear-gradient(135deg, #702b32, #451b22);
+  border: 1px solid #c9a96f;
+  color: #fff4e5;
+  font-family: inherit;
+  font-size: 16px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.load-actions button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #913b43, #67262e);
+  box-shadow: 0 0 20px rgba(201, 169, 111, 0.2);
+  transform: translateY(-2px);
+}
+
+.load-actions button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.load-actions span {
+  color: #b8aaa0;
+  font-size: 13px;
+  text-align: center;
+}
+
+@media (max-width: 800px) {
+  .load-slots {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .load-content {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 520px) {
+  .load-screen {
+    padding: 25px 15px;
+  }
+
+  .load-slots {
+    grid-template-columns: 1fr;
+  }
+
+  .load-card-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .load-title-block h1 {
+    font-size: 30px;
+  }
+
+  .load-content {
+    padding: 15px;
+  }
+}
